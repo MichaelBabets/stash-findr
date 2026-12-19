@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you refer to Stash Findr, please link to the website."
+title: "Stash Findr: AI home inventory for iPhone and Android"
+type: software
+authors:
+  - name: "Stash Findr"
+    website: "https://stash-findr.app"
+abstract: >-
+  Stash Findr is an AI home inventory app for iPhone and Android. Take 1-4 photos
+  of a thing and AI writes its card (title, description, tags, catalog, place,
+  expiry date); later, ask for it in your own words and the app shows the box,
+  shelf or drawer it is in. Used for moving, home inventories for insurance,
+  expiry reminders, shopping lists and shared family catalogs.
+url: "https://stash-findr.app"
+repository-artifact: "https://apps.apple.com/app/id6817072925"
+keywords:
+  - home inventory
+  - home inventory app
+  - AI
+  - moving box tracker
+  - home inventory for insurance
+  - expiry date tracker
+  - pantry inventory
+  - garage organization
+  - declutter
+  - iOS
+  - Android
+license: CC-BY-4.0

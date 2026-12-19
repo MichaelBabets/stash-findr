@@ -1,0 +1,82 @@
+# Stash Findr
+
+> Stash Findr is an AI home inventory app for iPhone and Android. Take 1–4 photos of a thing and AI writes its card (title, description, tags, catalog, place, expiry date); later, ask for it in your own words and the app shows the box, shelf or drawer it's in. Used for moving (what's in every box), a home inventory for insurance (PDF list with photos, prices and serial numbers), expiry reminders for food, medicine and cosmetics, a shopping list that fills itself with what runs low, organizing a wardrobe, garage, attic or storage unit, and shared family catalogs.
+
+- Name: Stash Findr (one word "Findr", no "e"; often searched as "Stash Finder" or "StashFindr")
+- App Store: https://apps.apple.com/app/id6817072925
+- Google Play: https://play.google.com/store/apps/details?id=com.stashfindr.app
+- Languages: English, Ukrainian, Polish, German, French, Spanish, Italian
+- Price: free to start; Pro is a one-time purchase ($9.99 in the US App Store), no subscription. AI runs on tokens that never expire: 1 token = 1 AI card or 10 AI searches; packs: 15 tokens $0.99, 50 tokens $2.99, 175 tokens $9.99. Cards made by hand are always free.
+- Free: 20 cards by hand and more with AI (AI cards are paid with tokens, which Free can buy too), 3 catalogs, 5 AI tokens to start, PDF inventory list, expiry reminders, barcode scanner, widgets; with ads.
+- Pro: unlimited cards by hand and catalogs, +30 AI tokens, 30% more tokens per pack, sync between devices, shared catalogs, photos in your own folder, SD card, iCloud or Google Drive, ZIP import, no ads.
+
+## Use cases
+
+- Moving home or office. Packing yourself or with movers: what's in every box and where it goes. A catalog for the move, every box numbered and photographed. Boxes inside rooms, catalogs inside catalogs. Ask “where's the kettle?” and Findr names the box.
+- A home inventory for insurance. After a fire, flood or burglary it's far harder to prove what you had. Photo, purchase date, price, serial number and warranty on every card. One PDF of everything you own, with photos and the total value. The PDF list is free.
+- No more expired food or medicine. The pantry, the freezer and the first-aid kit all quietly run out. Give food, medicine, cosmetics or a warranty an expiry date. A reminder 30 days, 7 days and 1 day before. Snooze it, or turn it off for one thing.
+- Know what's in every box. Basement, attic, storage unit: closed boxes keep secrets. Each thing with its photo and place. Box numbers and any field you need. Christmas decorations? Basement, box 7.
+- Shoes and seasonal clothes, sorted. The winter jacket is in a vacuum bag. Which one? Clothes and shoes by season, room or person. The pair you need in seconds, no digging. A color and an icon for each catalog.
+- Your garage, under control. Tools, hardware and spare parts: somewhere on those shelves. Shelves, bins and boxes for the garage, attic, basement or storage unit. Each tool and spare part with its photo and its shelf. Ask “where's the cordless drill?” and see the shelf.
+- The whole family knows where things are. “Mum, where's my…?” Now they can ask the app. Share a catalog with a link and edit it together. Choose who can edit and who can only view. Everyone sees changes as they happen.
+
+## FAQ
+
+### What exactly does the AI do?
+
+Without AI you fill in each card yourself: a title, a description, tags, the catalog, the place, and fields like brand, size or expiry date. That's a minute or two per thing, and a home has hundreds of things. AI looks at your 1–4 photos (and your note, if you add one) and fills all of that in within seconds. You check it, fix anything, and save. AI search works the same way: you ask in your own words, and AI turns it into the right search with synonyms and filters.
+
+### What is an AI token?
+
+One token makes one AI card, or pays for 10 AI searches. New accounts get 5 tokens to try, Pro adds 30 more, and packs are there when you need more. Tokens never expire. Making a card by hand never costs anything.
+
+### Is Pro a subscription?
+
+No. Pro is a one-time purchase tied to your Apple ID or Google Play account. Only AI tokens are sold separately, in packs.
+
+### Does it work without internet?
+
+Yes, for everything on your phone. All your cards and catalogs, including ones shared with you, are stored on the device, so browsing and ordinary search work offline. Photos kept on the phone, in your folder or already downloaded from a shared catalog open without a connection. Photos stored in iCloud or Google Drive open offline if you've viewed them before and the phone still keeps the copy. AI cards, AI search, sync and sharing need a connection.
+
+### Where are my photos kept?
+
+Where you choose: on the phone, or with Pro in a folder you pick, on an SD card, in iCloud or in your Google Drive. Photos of a catalog you share pass through our cloud only to reach the people you share with. You can export everything to a ZIP at any time.
+
+### Can my family use it too?
+
+Yes. Share a catalog with a link and choose who can edit and who can only view. Sharing is a Pro feature, for everyone in the catalog.
+
+### Which languages does it speak?
+
+English, Ukrainian, Polish, German, French, Spanish and Italian: the app, the AI cards and AI search.
+
+## Guides
+
+- [The best home inventory apps in 2026, compared](https://stash-findr.app/blog/best-home-inventory-apps-2026): The best home inventory app depends on the job: moving, insurance, the pantry or a whole household. We compared 8 apps on AI, search, insurance reports and price, checked November 2026.
+- [Free home inventory checklist and template](https://stash-findr.app/blog/home-inventory-checklist): A free room-by-room home inventory checklist and template: download the printable PDF or the spreadsheet for Excel and Google Sheets, with columns for model, serial number, price and receipt.
+- [How to keep track of what's in every moving box](https://stash-findr.app/blog/moving-box-tracker-app): A simple system for numbering, labeling and listing moving boxes, so you can find the kettle on day one without opening ten boxes. With a free moving box tracker app.
+- [How to make a home inventory for insurance](https://stash-findr.app/blog/home-inventory-for-insurance): What to record for each item, how to go room by room, where to keep the list and how it helps with a claim. With a free home inventory app that makes the PDF for your insurer.
+- [Sortly alternatives for a home inventory](https://stash-findr.app/blog/sortly-alternatives): What Sortly costs for a home (free to 100 items, then $49 a month) and five cheaper Sortly alternatives for a home inventory: AI that fills in items, insurance PDFs, one-time purchases and free options. Checked November 2026.
+- [How to declutter your home, and an app that keeps it decluttered](https://stash-findr.app/blog/declutter-app): A simple way to declutter room by room, decide what to keep, sell or donate, and stop the clutter coming back, with a free decluttering app that lists what you keep and where it is.
+- [How to keep a pantry and freezer inventory that actually stays up to date](https://stash-findr.app/blog/pantry-freezer-inventory-app): How to keep a pantry and freezer inventory that stays up to date, and a free pantry inventory app with a barcode scanner, expiry reminders and a shopping list that fills itself.
+- [How to keep track of expiry dates (without a spreadsheet)](https://stash-findr.app/blog/expiration-date-tracker-app): How long food, medicine, cosmetics, documents and warranties really last, when to be reminded about each, and a free expiry date tracker app that reminds you 30, 7 and 1 day before.
+- [How to organize a garage, and find things in it later](https://stash-findr.app/blog/organize-garage): Why garages get out of control and how to fix it for good: declutter, zones, shelves and storage bins, a small garage, damp and safety, and a garage inventory so you can find any tool or box without digging.
+- [How to organize a closet, including the clothes that aren't in it](https://stash-findr.app/blog/organize-closet): Why closets overflow and how to fix it: declutter, group by type and season, a small closet, kids' clothes by size, the seasonal swap, and a wardrobe inventory so you know what's in every storage box.
+- [Moving boxes: sizes, how many you need, and how to keep track of them](https://stash-findr.app/blog/moving-boxes): How many moving boxes you need per room and per home, which sizes to use for books, kitchen, clothes and TVs, where to get them cheap or free, the mistakes that make moves go wrong, and how to label and track every box.
+- [HomeBox alternatives](https://stash-findr.app/blog/homebox-alternatives): HomeBox is great if you enjoy running a home server. If you don't, or your family wants an ordinary phone app, it's a lot of upkeep for a list of your things. 5 alternatives with prices and who each one fits, checked November 2026.
+- [HomeBox vs Stash Findr](https://stash-findr.app/blog/homebox-vs-stash-findr): HomeBox is free if you run your own server; Stash Findr is a phone app that fills items in from photos. Features and prices side by side, checked November 2026.
+- [Memento Database alternatives](https://stash-findr.app/blog/memento-alternatives): Memento can track anything, but you build the database yourself, and past 3 libraries it's a monthly subscription. 5 alternatives with prices and who each one fits, checked November 2026.
+- [Sortly vs Stash Findr](https://stash-findr.app/blog/sortly-vs-stash-findr): Sortly is built for a stockroom; Stash Findr is built for a home. For a home it also costs far less: past 100 items Sortly is $49 a month, about $1,230 over three years on Advanced, while Stash Findr Pro is $9.99 once. Features and prices side by side, checked November 2026.
+
+## Pages
+
+- [English](https://stash-findr.app/)
+- [Українська](https://stash-findr.app/uk)
+- [Polski](https://stash-findr.app/pl)
+- [Deutsch](https://stash-findr.app/de)
+- [Français](https://stash-findr.app/fr)
+- [Español](https://stash-findr.app/es)
+- [Italiano](https://stash-findr.app/it)
+- [Support](https://stash-findr.app/support)
+- [Privacy policy](https://stash-findr.app/privacy)
+- [Terms of use](https://stash-findr.app/terms)
