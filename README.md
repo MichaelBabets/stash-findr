@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6817072925"><img src="assets/badges/app-store-en.svg" alt="Download on the App Store" height="48" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.stashfindr.app"><img src="assets/badges/google-play-en.svg" alt="Get it on Google Play" height="48" /></a>
+  <a href="https://apps.apple.com/app/id6817072925"><img src="assets/badges/store-apple-en.svg" alt="Download on the App Store" height="48" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.stashfindr.app"><img src="assets/badges/store-google-en.svg" alt="Get it on Google Play" height="48" /></a>
 </p>
 
 <p align="center">
