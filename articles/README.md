@@ -1,6 +1,6 @@
 # Articles
 
-Guides and app comparisons from the [Stash Findr blog](https://stash-findr.app/blog), mirrored as Markdown. Every article links to its original page.
+Short summaries of the guides and app comparisons on the [Stash Findr blog](https://stash-findr.app/blog): what each article covers and the questions it answers. The full text is on the website; every summary links to it.
 
 Languages: [English](#en) · [Українська](#uk) · [Polski](#pl) · [Deutsch](#de) · [Français](#fr) · [Español](#es) · [Italiano](#it)
 

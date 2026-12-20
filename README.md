@@ -21,7 +21,6 @@
   <img alt="Platforms: iOS, Android" src="https://img.shields.io/badge/platforms-iOS%20%7C%20Android-1f6feb" />
   <img alt="Languages: 7" src="https://img.shields.io/badge/languages-7-2da44e" />
   <img alt="Pro: one-time purchase" src="https://img.shields.io/badge/Pro-one--time%20purchase-8250df" />
-  <img alt="Works offline" src="https://img.shields.io/badge/works-offline-bf8700" />
 </p>
 
 <p align="center">
@@ -29,7 +28,7 @@
 </p>
 
 > **About this repository.** This is the public knowledge base of Stash Findr: what the app does, how it works,
-> pricing, FAQ, diagrams, store texts and every guide from the blog, as plain Markdown. It contains no app source
+> pricing, FAQ, diagrams, store texts and summaries of every guide on the blog, as plain Markdown. It contains no app source
 > code. The app itself is on the [App Store](https://apps.apple.com/app/id6817072925) and
 > [Google Play](https://play.google.com/store/apps/details?id=com.stashfindr.app).
 
@@ -91,7 +90,7 @@ More: [How it works, with diagrams](docs/how-it-works.md).
 - **Expiry reminders** a month, a week and a day before
 - **Shopping list that fills itself**: set a minimum, and what runs low lands on the list
 - **Barcode scanner**: scan to add, scan again to find
-- **Works offline**: every card and catalog lives on the phone
+- **Stored on your phone**: cards and catalogs live on the device; browsing and ordinary search don't need a connection
 - **Photos stored your way**: on the phone, in your folder, on an SD card, in iCloud or Google Drive
 - **Shared family catalogs**, sync between devices (Pro)
 - **PIN and Face ID / Touch ID lock**, **ZIP export and import**, **home screen widgets**
@@ -123,7 +122,7 @@ English · Українська · Polski · Deutsch · Français · Español ·
 | Folder | What's inside |
 |---|---|
 | [`docs/`](docs) | Features, how it works, use cases, pricing, FAQ, privacy and data, architecture, press kit |
-| [`articles/`](articles) | Every guide from the [Stash Findr blog](https://stash-findr.app/blog) in Markdown, in 7 languages |
+| [`articles/`](articles) | Summaries of the [Stash Findr blog](https://stash-findr.app/blog) guides, in 7 languages, with links to the full articles |
 | [`store-listing/`](store-listing) | The App Store and Google Play texts, in 7 languages |
 | [`checklists/`](checklists) | The free home inventory checklist: printable PDF and CSV for Excel / Google Sheets, in 7 languages |
 | [`assets/`](assets) | App icon, screenshots, product photos, a short demo video |

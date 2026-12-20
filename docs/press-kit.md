@@ -26,7 +26,7 @@ PDF is free), to get reminders before food, medicine and cosmetics expire, to ke
 and to sort the garage, the attic, the wardrobe and the storage unit. With Pro, a family shares catalogs and sees
 changes as they happen.
 
-Everything is stored on the phone and works offline. Photos stay where the user chooses: on the phone, in a folder,
+Cards and catalogs are stored on the phone, so browsing and ordinary search don't need a connection. Photos stay where the user chooses: on the phone, in a folder,
 on an SD card, in iCloud or in Google Drive. There's no subscription: Pro is bought once, and AI runs on tokens that
 never expire.
 

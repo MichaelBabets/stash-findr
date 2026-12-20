@@ -51,7 +51,7 @@ free version too.
 
 | Feature | Details | Plan |
 |---|---|---|
-| Works offline | Every card and catalog, shared ones too, is stored on the phone | Free and Pro |
+| Stored on the phone | Every card and catalog, shared ones too, is kept on the device, so browsing and ordinary search work without a connection; AI, sync and sharing need one | Free and Pro |
 | Photo storage | On the phone · in a folder you choose · on an SD card · in iCloud · in your Google Drive | Phone free; the rest Pro |
 | ZIP export | Take everything with you at any time | Free and Pro |
 | App lock | PIN, Face ID or Touch ID | Free and Pro |
