@@ -31,4 +31,4 @@ canonical: https://stash-findr.app/blog/expiration-date-tracker-app
 - Is there a document expiry tracker app?
 - Is an Excel expiration date tracker enough?
 
-**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/expiration-date-tracker-app)**
+**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/expiration-date-tracker-app?utm_source=github&utm_medium=articles)**

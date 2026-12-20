@@ -27,4 +27,4 @@ canonical: https://stash-findr.app/fr/blog/home-inventory-checklist
 - Tableur ou appli pour l'inventaire de la maison ?
 - Où conserver l'inventaire de la maison ?
 
-**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/home-inventory-checklist)**
+**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/home-inventory-checklist?utm_source=github&utm_medium=articles)**

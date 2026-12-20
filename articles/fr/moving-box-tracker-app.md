@@ -30,4 +30,4 @@ canonical: https://stash-findr.app/fr/blog/moving-box-tracker-app
 - Que mettre dans le carton « à ouvrir en premier » ?
 - Peut-on utiliser des QR codes sur les cartons ?
 
-**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/moving-box-tracker-app)**
+**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/moving-box-tracker-app?utm_source=github&utm_medium=articles)**

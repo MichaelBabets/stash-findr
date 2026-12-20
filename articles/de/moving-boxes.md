@@ -34,4 +34,4 @@ canonical: https://stash-findr.app/de/blog/moving-boxes
 - Wo bekomme ich Umzugskartons kostenlos?
 - Wie behalte ich den Überblick, was in jedem Karton ist?
 
-**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/moving-boxes)**
+**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/moving-boxes?utm_source=github&utm_medium=articles)**

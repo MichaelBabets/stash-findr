@@ -30,4 +30,4 @@ canonical: https://stash-findr.app/es/blog/declutter-app
 - ¿Cómo evito que vuelva el desorden?
 - ¿Vale la pena hacer un inventario después de ordenar?
 
-**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/declutter-app)**
+**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/declutter-app?utm_source=github&utm_medium=articles)**

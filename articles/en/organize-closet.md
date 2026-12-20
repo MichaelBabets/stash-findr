@@ -36,4 +36,4 @@ canonical: https://stash-findr.app/blog/organize-closet
 - How do I organize kids' clothes?
 - Organize a closet by color or by type?
 
-**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/organize-closet)**
+**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/organize-closet?utm_source=github&utm_medium=articles)**

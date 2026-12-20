@@ -34,4 +34,4 @@ canonical: https://stash-findr.app/es/blog/moving-boxes
 - ¿Dónde conseguir cajas de mudanza gratis?
 - ¿Cómo controlo lo que hay en cada caja de mudanza?
 
-**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/moving-boxes)**
+**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/moving-boxes?utm_source=github&utm_medium=articles)**

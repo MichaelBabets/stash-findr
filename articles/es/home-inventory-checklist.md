@@ -27,4 +27,4 @@ canonical: https://stash-findr.app/es/blog/home-inventory-checklist
 - ¿Mejor una hoja de cálculo o una app para el inventario del hogar?
 - ¿Dónde guardo el inventario del hogar?
 
-**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/home-inventory-checklist)**
+**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/home-inventory-checklist?utm_source=github&utm_medium=articles)**

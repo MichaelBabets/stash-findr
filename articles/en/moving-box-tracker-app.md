@@ -30,4 +30,4 @@ canonical: https://stash-findr.app/blog/moving-box-tracker-app
 - What should go in the open-first box?
 - Can I use QR codes on moving boxes?
 
-**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/moving-box-tracker-app)**
+**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/moving-box-tracker-app?utm_source=github&utm_medium=articles)**

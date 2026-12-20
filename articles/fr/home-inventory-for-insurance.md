@@ -34,4 +34,4 @@ canonical: https://stash-findr.app/fr/blog/home-inventory-for-insurance
 - Une vidéo de la maison suffit-elle ?
 - Peut-on déclarer un sinistre sans inventaire ?
 
-**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/home-inventory-for-insurance)**
+**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/home-inventory-for-insurance?utm_source=github&utm_medium=articles)**

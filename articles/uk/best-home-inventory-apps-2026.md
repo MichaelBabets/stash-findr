@@ -31,4 +31,4 @@ _Stash Findr робимо ми, і він є серед застосунків �
 - Чи є застосунок для обліку речей без підписки?
 - Який застосунок найкращий для опису майна для страховки?
 
-**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/best-home-inventory-apps-2026)**
+**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/best-home-inventory-apps-2026?utm_source=github&utm_medium=articles)**

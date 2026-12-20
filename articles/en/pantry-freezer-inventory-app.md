@@ -29,4 +29,4 @@ canonical: https://stash-findr.app/blog/pantry-freezer-inventory-app
 - How often should I update a pantry inventory?
 - Can I share a pantry inventory with my family?
 
-**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/pantry-freezer-inventory-app)**
+**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/pantry-freezer-inventory-app?utm_source=github&utm_medium=articles)**

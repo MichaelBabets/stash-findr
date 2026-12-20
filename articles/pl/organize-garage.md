@@ -38,4 +38,4 @@ canonical: https://stash-findr.app/pl/blog/organize-garage
 - Czy robić kartę dla każdej śrubki?
 - Jak zorganizować narzędzia w garażu?
 
-**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/organize-garage)**
+**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/organize-garage?utm_source=github&utm_medium=articles)**

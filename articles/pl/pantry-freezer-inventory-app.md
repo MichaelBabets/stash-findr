@@ -29,4 +29,4 @@ canonical: https://stash-findr.app/pl/blog/pantry-freezer-inventory-app
 - Jak często aktualizować spis spiżarni?
 - Czy mogę prowadzić spis spiżarni razem z rodziną?
 
-**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/pantry-freezer-inventory-app)**
+**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/pantry-freezer-inventory-app?utm_source=github&utm_medium=articles)**

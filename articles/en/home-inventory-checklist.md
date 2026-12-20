@@ -27,4 +27,4 @@ canonical: https://stash-findr.app/blog/home-inventory-checklist
 - Is a spreadsheet or an app better for a home inventory?
 - Where should I keep my home inventory?
 
-**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/home-inventory-checklist)**
+**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/home-inventory-checklist?utm_source=github&utm_medium=articles)**

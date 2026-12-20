@@ -38,4 +38,4 @@ canonical: https://stash-findr.app/it/blog/organize-garage
 - Serve una scheda per ogni vite?
 - Come organizzo gli attrezzi del garage?
 
-**[Leggi l'articolo completo su stash-findr.app →](https://stash-findr.app/it/blog/organize-garage)**
+**[Leggi l'articolo completo su stash-findr.app →](https://stash-findr.app/it/blog/organize-garage?utm_source=github&utm_medium=articles)**

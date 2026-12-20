@@ -34,4 +34,4 @@ canonical: https://stash-findr.app/fr/blog/moving-boxes
 - Où trouver des cartons de déménagement gratuits ?
 - Comment savoir ce qu'il y a dans chaque carton ?
 
-**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/moving-boxes)**
+**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/moving-boxes?utm_source=github&utm_medium=articles)**

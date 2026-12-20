@@ -38,9 +38,9 @@ never expire.
 | Platforms | iPhone, Android |
 | Languages | English, Ukrainian, Polish, German, French, Spanish, Italian |
 | Price | Free; Pro $9.99 one-time (US); AI token packs from $0.99 |
-| Website | <https://stash-findr.app> |
-| App Store | <https://apps.apple.com/app/id6817072925> |
-| Google Play | <https://play.google.com/store/apps/details?id=com.stashfindr.app> |
+| Website | [stash-findr.app](https://stash-findr.app?utm_source=github&utm_medium=docs) |
+| App Store | [apps.apple.com/app/id6817072925](https://apps.apple.com/app/id6817072925?pt=117990315&ct=github-docs&mt=8) |
+| Google Play | [play.google.com/store/apps/details?id=com.stashfindr.app](https://play.google.com/store/apps/details?id=com.stashfindr.app&referrer=utm_source%3Dgithub%26utm_medium%3Ddocs) |
 
 ## Images
 
@@ -62,4 +62,4 @@ Store texts in 7 languages: [store-listing](../store-listing).
 
 ## Contact
 
-<https://stash-findr.app/support>
+[stash-findr.app/support](https://stash-findr.app/support?utm_source=github&utm_medium=docs)

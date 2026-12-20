@@ -30,4 +30,4 @@ canonical: https://stash-findr.app/fr/blog/declutter-app
 - Comment empêcher le désordre de revenir ?
 - Faire un inventaire après avoir désencombré, ça vaut le coup ?
 
-**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/declutter-app)**
+**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/declutter-app?utm_source=github&utm_medium=articles)**

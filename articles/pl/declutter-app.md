@@ -30,4 +30,4 @@ canonical: https://stash-findr.app/pl/blog/declutter-app
 - Jak nie dopuścić, żeby bałagan wrócił?
 - Czy warto robić spis rzeczy po porządkach?
 
-**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/declutter-app)**
+**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/declutter-app?utm_source=github&utm_medium=articles)**

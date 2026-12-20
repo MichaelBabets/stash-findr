@@ -34,4 +34,4 @@ canonical: https://stash-findr.app/pl/blog/home-inventory-for-insurance
 - Czy wystarczy nagranie wideo?
 - Czy można zgłosić szkodę bez spisu mienia?
 
-**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/home-inventory-for-insurance)**
+**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/home-inventory-for-insurance?utm_source=github&utm_medium=articles)**

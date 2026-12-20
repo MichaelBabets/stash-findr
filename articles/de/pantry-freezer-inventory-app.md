@@ -29,4 +29,4 @@ canonical: https://stash-findr.app/de/blog/pantry-freezer-inventory-app
 - Wie oft sollte ich die Vorratsliste aktualisieren?
 - Kann ich die Vorratsliste mit meiner Familie teilen?
 
-**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/pantry-freezer-inventory-app)**
+**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/pantry-freezer-inventory-app?utm_source=github&utm_medium=articles)**

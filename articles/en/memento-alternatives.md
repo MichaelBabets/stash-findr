@@ -30,4 +30,4 @@ _We make Stash Findr, one of the apps in this article. We've kept the other apps
 - Is Memento Database free?
 - Is there a free alternative to Memento Database?
 
-**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/memento-alternatives)**
+**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/memento-alternatives?utm_source=github&utm_medium=articles)**

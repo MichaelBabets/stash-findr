@@ -36,4 +36,4 @@ canonical: https://stash-findr.app/uk/blog/organize-closet
 - Як організувати дитячий одяг?
 - Організовувати шафу за кольором чи за типом?
 
-**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/organize-closet)**
+**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/organize-closet?utm_source=github&utm_medium=articles)**

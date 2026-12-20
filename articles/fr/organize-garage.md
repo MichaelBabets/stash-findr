@@ -38,4 +38,4 @@ canonical: https://stash-findr.app/fr/blog/organize-garage
 - Faut-il une fiche pour chaque vis ?
 - Comment ranger les outils dans le garage ?
 
-**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/organize-garage)**
+**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/organize-garage?utm_source=github&utm_medium=articles)**

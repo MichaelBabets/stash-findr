@@ -30,4 +30,4 @@ _We make Stash Findr, one of the apps in this article. We've kept the other apps
 - Is HomeBox free?
 - Is there a free alternative to HomeBox?
 
-**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/homebox-alternatives)**
+**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/homebox-alternatives?utm_source=github&utm_medium=articles)**

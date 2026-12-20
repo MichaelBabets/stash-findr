@@ -30,4 +30,4 @@ canonical: https://stash-findr.app/es/blog/moving-box-tracker-app
 - ¿Qué meto en la caja «abrir primero»?
 - ¿Puedo usar códigos QR en las cajas?
 
-**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/moving-box-tracker-app)**
+**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/moving-box-tracker-app?utm_source=github&utm_medium=articles)**

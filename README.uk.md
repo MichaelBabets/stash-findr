@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6817072925"><img src="assets/badges/store-apple-uk.svg" alt="Завантажити в App Store" height="48" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.stashfindr.app"><img src="assets/badges/store-google-uk.svg" alt="Завантажити з Google Play" height="48" /></a>
+  <a href="https://apps.apple.com/app/id6817072925?pt=117990315&ct=github-readme&mt=8"><img src="assets/badges/store-apple-uk.svg" alt="Завантажити в App Store" height="48" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.stashfindr.app&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme"><img src="assets/badges/store-google-uk.svg" alt="Завантажити з Google Play" height="48" /></a>
 </p>
 
 <p align="center">
-  <a href="https://stash-findr.app/uk">Сайт</a> ·
-  <a href="https://stash-findr.app/uk/blog">Блог</a> ·
+  <a href="https://stash-findr.app/uk?utm_source=github&utm_medium=readme">Сайт</a> ·
+  <a href="https://stash-findr.app/uk/blog?utm_source=github&utm_medium=readme">Блог</a> ·
   <a href="README.md">English</a>
 </p>
 
@@ -123,18 +123,18 @@ flowchart LR
 | Папка | Що всередині |
 |---|---|
 | [`docs/`](docs) | Можливості (кожна фіча окремим файлом), як це працює, сценарії, ціни, FAQ, приватність, прес-кіт (англійською) |
-| [`articles/`](articles) | Короткий зміст статей [блогу Stash Findr](https://stash-findr.app/uk/blog) сімома мовами, з посиланнями на повні версії |
+| [`articles/`](articles) | Короткий зміст статей [блогу Stash Findr](https://stash-findr.app/uk/blog?utm_source=github&utm_medium=readme) сімома мовами, з посиланнями на повні версії |
 | [`store-listing/`](store-listing) | Тексти App Store та Google Play, зокрема [українською](store-listing/uk.md) |
 | [`checklists/`](checklists) | Безкоштовний чекліст речей: PDF для друку та CSV для Excel чи Google Таблиць |
 | [`assets/`](assets) | Іконка, скріншоти, демо-відео |
 
 ## Посилання
 
-- Сайт: <https://stash-findr.app/uk>
-- Підтримка: <https://stash-findr.app/support>
-- Політика конфіденційності: <https://stash-findr.app/privacy>
+- Сайт: [stash-findr.app/uk](https://stash-findr.app/uk?utm_source=github&utm_medium=readme)
+- Підтримка: [stash-findr.app/support](https://stash-findr.app/support?utm_source=github&utm_medium=readme)
+- Політика конфіденційності: [stash-findr.app/privacy](https://stash-findr.app/privacy?utm_source=github&utm_medium=readme)
 
 ## Ліцензія
 
-Тексти, діаграми та чеклісти: [CC BY 4.0](LICENSE), з посиланням на <https://stash-findr.app>. Назва, іконка та
+Тексти, діаграми та чеклісти: [CC BY 4.0](LICENSE), з посиланням на [stash-findr.app](https://stash-findr.app?utm_source=github&utm_medium=readme). Назва, іконка та
 скріншоти належать застосунку.

@@ -38,4 +38,4 @@ canonical: https://stash-findr.app/de/blog/organize-garage
 - Brauche ich eine Karte für jede Schraube?
 - Wie organisiere ich Werkzeug in der Garage?
 
-**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/organize-garage)**
+**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/organize-garage?utm_source=github&utm_medium=articles)**

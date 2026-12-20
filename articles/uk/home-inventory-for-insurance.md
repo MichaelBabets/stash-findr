@@ -34,4 +34,4 @@ canonical: https://stash-findr.app/uk/blog/home-inventory-for-insurance
 - Чи достатньо відеоогляду?
 - Чи можна подати страхову заяву без опису майна?
 
-**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/home-inventory-for-insurance)**
+**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/home-inventory-for-insurance?utm_source=github&utm_medium=articles)**

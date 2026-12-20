@@ -34,4 +34,4 @@ canonical: https://stash-findr.app/blog/moving-boxes
 - Where can I get moving boxes for free?
 - How do I keep track of what's in each moving box?
 
-**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/moving-boxes)**
+**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/moving-boxes?utm_source=github&utm_medium=articles)**

@@ -30,4 +30,4 @@ canonical: https://stash-findr.app/blog/declutter-app
 - How do I stop clutter coming back?
 - Is a home inventory worth it after decluttering?
 
-**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/declutter-app)**
+**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/declutter-app?utm_source=github&utm_medium=articles)**

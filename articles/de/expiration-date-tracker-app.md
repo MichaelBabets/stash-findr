@@ -28,4 +28,4 @@ canonical: https://stash-findr.app/de/blog/expiration-date-tracker-app
 - Kann ich auch Garantien und Dokumente verfolgen?
 - Reicht eine Excel-Tabelle für Haltbarkeitsdaten?
 
-**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/expiration-date-tracker-app)**
+**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/expiration-date-tracker-app?utm_source=github&utm_medium=articles)**

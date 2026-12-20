@@ -27,4 +27,4 @@ canonical: https://stash-findr.app/pl/blog/home-inventory-checklist
 - Co lepsze do spisu mienia: arkusz czy aplikacja?
 - Gdzie trzymać spis mienia?
 
-**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/home-inventory-checklist)**
+**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/home-inventory-checklist?utm_source=github&utm_medium=articles)**

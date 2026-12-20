@@ -38,4 +38,4 @@ canonical: https://stash-findr.app/blog/organize-garage
 - Should I make a card for every screw?
 - How do I organize garage tools?
 
-**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/organize-garage)**
+**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/organize-garage?utm_source=github&utm_medium=articles)**

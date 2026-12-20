@@ -36,4 +36,4 @@ canonical: https://stash-findr.app/fr/blog/organize-closet
 - Comment ranger les vêtements des enfants ?
 - Ranger une armoire par couleur ou par type ?
 
-**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/organize-closet)**
+**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/organize-closet?utm_source=github&utm_medium=articles)**

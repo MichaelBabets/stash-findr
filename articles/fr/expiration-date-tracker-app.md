@@ -28,4 +28,4 @@ canonical: https://stash-findr.app/fr/blog/expiration-date-tracker-app
 - Peut-on aussi suivre les garanties et les papiers ?
 - Un tableur Excel suffit-il pour les dates de péremption ?
 
-**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/expiration-date-tracker-app)**
+**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/expiration-date-tracker-app?utm_source=github&utm_medium=articles)**

@@ -30,4 +30,4 @@ canonical: https://stash-findr.app/de/blog/declutter-app
 - Wie verhindere ich, dass das Chaos zurückkommt?
 - Lohnt sich eine Inventarliste nach dem Ausmisten?
 
-**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/declutter-app)**
+**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/declutter-app?utm_source=github&utm_medium=articles)**

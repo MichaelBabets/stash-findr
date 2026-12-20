@@ -30,4 +30,4 @@ canonical: https://stash-findr.app/de/blog/moving-box-tracker-app
 - Was kommt in den Karton „zuerst öffnen“?
 - Kann ich QR-Codes auf Umzugskartons verwenden?
 
-**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/moving-box-tracker-app)**
+**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/moving-box-tracker-app?utm_source=github&utm_medium=articles)**

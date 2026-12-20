@@ -27,4 +27,4 @@ canonical: https://stash-findr.app/uk/blog/home-inventory-checklist
 - Що краще для опису майна: таблиця чи застосунок?
 - Де зберігати опис майна?
 
-**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/home-inventory-checklist)**
+**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/home-inventory-checklist?utm_source=github&utm_medium=articles)**

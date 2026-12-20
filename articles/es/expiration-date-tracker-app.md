@@ -28,4 +28,4 @@ canonical: https://stash-findr.app/es/blog/expiration-date-tracker-app
 - ¿También puedo controlar garantías y documentos?
 - ¿Basta una hoja de Excel para las fechas de caducidad?
 
-**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/expiration-date-tracker-app)**
+**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/expiration-date-tracker-app?utm_source=github&utm_medium=articles)**

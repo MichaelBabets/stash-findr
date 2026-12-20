@@ -36,4 +36,4 @@ canonical: https://stash-findr.app/de/blog/organize-closet
 - Wie organisiere ich Kinderkleidung?
 - Kleiderschrank nach Farbe oder nach Art sortieren?
 
-**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/organize-closet)**
+**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/organize-closet?utm_source=github&utm_medium=articles)**

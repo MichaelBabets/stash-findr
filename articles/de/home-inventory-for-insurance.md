@@ -34,4 +34,4 @@ canonical: https://stash-findr.app/de/blog/home-inventory-for-insurance
 - Reicht ein Video-Rundgang?
 - Kann ich einen Schaden ohne Inventarliste melden?
 
-**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/home-inventory-for-insurance)**
+**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/home-inventory-for-insurance?utm_source=github&utm_medium=articles)**

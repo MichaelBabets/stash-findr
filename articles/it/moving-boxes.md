@@ -34,4 +34,4 @@ canonical: https://stash-findr.app/it/blog/moving-boxes
 - Dove trovare scatoloni per il trasloco gratis?
 - Come tengo traccia di cosa c'è in ogni scatolone?
 
-**[Leggi l'articolo completo su stash-findr.app →](https://stash-findr.app/it/blog/moving-boxes)**
+**[Leggi l'articolo completo su stash-findr.app →](https://stash-findr.app/it/blog/moving-boxes?utm_source=github&utm_medium=articles)**

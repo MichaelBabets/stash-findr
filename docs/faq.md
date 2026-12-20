@@ -33,8 +33,8 @@ Findr by voice in any of them.
 
 ### Which phones does it run on?
 
-iPhone ([App Store](https://apps.apple.com/app/id6817072925)) and Android
-([Google Play](https://play.google.com/store/apps/details?id=com.stashfindr.app)).
+iPhone ([App Store](https://apps.apple.com/app/id6817072925?pt=117990315&ct=github-docs&mt=8)) and Android
+([Google Play](https://play.google.com/store/apps/details?id=com.stashfindr.app&referrer=utm_source%3Dgithub%26utm_medium%3Ddocs)).
 
 ## Price
 
@@ -106,4 +106,4 @@ reminder or turn it off for one thing.
 
 ## Help
 
-Support: <https://stash-findr.app/support>
+Support: [stash-findr.app/support](https://stash-findr.app/support?utm_source=github&utm_medium=docs)

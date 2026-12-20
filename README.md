@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6817072925"><img src="assets/badges/store-apple-en.svg" alt="Download on the App Store" height="48" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.stashfindr.app"><img src="assets/badges/store-google-en.svg" alt="Get it on Google Play" height="48" /></a>
+  <a href="https://apps.apple.com/app/id6817072925?pt=117990315&ct=github-readme&mt=8"><img src="assets/badges/store-apple-en.svg" alt="Download on the App Store" height="48" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.stashfindr.app&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme"><img src="assets/badges/store-google-en.svg" alt="Get it on Google Play" height="48" /></a>
 </p>
 
 <p align="center">
-  <a href="https://stash-findr.app/">Website</a> ·
-  <a href="https://stash-findr.app/blog">Blog</a> ·
+  <a href="https://stash-findr.app/?utm_source=github&utm_medium=readme">Website</a> ·
+  <a href="https://stash-findr.app/blog?utm_source=github&utm_medium=readme">Blog</a> ·
   <a href="README.uk.md">Українською</a>
 </p>
 
@@ -32,8 +32,8 @@
 
 > **About this repository.** This is the public knowledge base of Stash Findr: what the app does, how it works,
 > pricing, FAQ, diagrams, store texts and summaries of every guide on the blog, as plain Markdown. It contains no app source
-> code. The app itself is on the [App Store](https://apps.apple.com/app/id6817072925) and
-> [Google Play](https://play.google.com/store/apps/details?id=com.stashfindr.app).
+> code. The app itself is on the [App Store](https://apps.apple.com/app/id6817072925?pt=117990315&ct=github-readme&mt=8) and
+> [Google Play](https://play.google.com/store/apps/details?id=com.stashfindr.app&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme).
 
 The name is spelled **Stash Findr**: one word “Findr”, no “e”. People often search for it as *Stash Finder* or
 *StashFindr*.
@@ -125,7 +125,7 @@ English · Українська · Polski · Deutsch · Français · Español ·
 | Folder | What's inside |
 |---|---|
 | [`docs/`](docs) | Features (one page each), how it works, use cases, pricing, FAQ, privacy and data, press kit |
-| [`articles/`](articles) | Summaries of the [Stash Findr blog](https://stash-findr.app/blog) guides, in 7 languages, with links to the full articles |
+| [`articles/`](articles) | Summaries of the [Stash Findr blog](https://stash-findr.app/blog?utm_source=github&utm_medium=readme) guides, in 7 languages, with links to the full articles |
 | [`store-listing/`](store-listing) | The App Store and Google Play texts, in 7 languages |
 | [`checklists/`](checklists) | The free home inventory checklist: printable PDF and CSV for Excel / Google Sheets, in 7 languages |
 | [`assets/`](assets) | App icon, screenshots, product photos, a short demo video |
@@ -173,15 +173,15 @@ More answers: [docs/faq.md](docs/faq.md).
 
 ## Links
 
-- Website: <https://stash-findr.app>
-- App Store: <https://apps.apple.com/app/id6817072925>
-- Google Play: <https://play.google.com/store/apps/details?id=com.stashfindr.app>
-- Support: <https://stash-findr.app/support>
-- Privacy policy: <https://stash-findr.app/privacy> · Terms of use: <https://stash-findr.app/terms>
+- Website: [stash-findr.app](https://stash-findr.app?utm_source=github&utm_medium=readme)
+- App Store: [apps.apple.com/app/id6817072925](https://apps.apple.com/app/id6817072925?pt=117990315&ct=github-readme&mt=8)
+- Google Play: [play.google.com/store/apps/details?id=com.stashfindr.app](https://play.google.com/store/apps/details?id=com.stashfindr.app&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme)
+- Support: [stash-findr.app/support](https://stash-findr.app/support?utm_source=github&utm_medium=readme)
+- Privacy policy: [stash-findr.app/privacy](https://stash-findr.app/privacy?utm_source=github&utm_medium=readme) · Terms of use: [stash-findr.app/terms](https://stash-findr.app/terms?utm_source=github&utm_medium=readme)
 
 ## License
 
 The texts, diagrams and checklists in this repository are licensed under
-[CC BY 4.0](LICENSE): share and adapt them with a link back to <https://stash-findr.app>.
+[CC BY 4.0](LICENSE): share and adapt them with a link back to [stash-findr.app](https://stash-findr.app?utm_source=github&utm_medium=readme).
 “Stash Findr”, the app icon and the screenshots are the app's trademarks and product images: use them to refer to
 the app, not as your own brand.

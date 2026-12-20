@@ -14,5 +14,5 @@ so you're ready for an insurance claim. Printable PDF, and CSV for Excel or Goog
 | Italiano | [PDF](home-inventory-checklist-it.pdf) | [CSV](home-inventory-checklist-it.csv) |
 
 How to use it: [free home inventory checklist and template](../articles/en/home-inventory-checklist.md).
-Prefer to skip the typing? [Stash Findr](https://stash-findr.app) fills the list in from photos and makes the PDF
+Prefer to skip the typing? [Stash Findr](https://stash-findr.app?utm_source=github&utm_medium=checklists) fills the list in from photos and makes the PDF
 for your insurer.

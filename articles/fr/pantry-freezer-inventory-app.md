@@ -29,4 +29,4 @@ canonical: https://stash-findr.app/fr/blog/pantry-freezer-inventory-app
 - À quelle fréquence mettre à jour l'inventaire du garde-manger ?
 - Peut-on partager l'inventaire du garde-manger en famille ?
 
-**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/pantry-freezer-inventory-app)**
+**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/pantry-freezer-inventory-app?utm_source=github&utm_medium=articles)**

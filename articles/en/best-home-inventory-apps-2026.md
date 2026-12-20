@@ -31,4 +31,4 @@ _We make Stash Findr, one of the apps in this article. We've kept the other apps
 - Is there a home inventory app without a subscription?
 - What is the best home inventory app for insurance?
 
-**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/best-home-inventory-apps-2026)**
+**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/best-home-inventory-apps-2026?utm_source=github&utm_medium=articles)**

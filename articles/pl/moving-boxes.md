@@ -34,4 +34,4 @@ canonical: https://stash-findr.app/pl/blog/moving-boxes
 - Gdzie dostać kartony do przeprowadzki za darmo?
 - Jak śledzić, co jest w każdym kartonie?
 
-**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/moving-boxes)**
+**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/moving-boxes?utm_source=github&utm_medium=articles)**

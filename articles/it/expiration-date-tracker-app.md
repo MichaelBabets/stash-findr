@@ -28,4 +28,4 @@ canonical: https://stash-findr.app/it/blog/expiration-date-tracker-app
 - Posso tenere traccia anche di garanzie e documenti?
 - Basta un foglio Excel per le scadenze?
 
-**[Leggi l'articolo completo su stash-findr.app →](https://stash-findr.app/it/blog/expiration-date-tracker-app)**
+**[Leggi l'articolo completo su stash-findr.app →](https://stash-findr.app/it/blog/expiration-date-tracker-app?utm_source=github&utm_medium=articles)**

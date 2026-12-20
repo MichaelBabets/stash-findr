@@ -31,4 +31,4 @@ _Nous développons Stash Findr, l'une des applis de cet article. Les infos sur l
 - Existe-t-il une appli d'inventaire sans abonnement ?
 - Quelle est la meilleure appli d'inventaire pour l'assurance habitation ?
 
-**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/best-home-inventory-apps-2026)**
+**[Lire l'article complet sur stash-findr.app →](https://stash-findr.app/fr/blog/best-home-inventory-apps-2026?utm_source=github&utm_medium=articles)**

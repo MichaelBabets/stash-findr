@@ -34,4 +34,4 @@ canonical: https://stash-findr.app/es/blog/home-inventory-for-insurance
 - ¿Basta con un vídeo de la casa?
 - ¿Puedo dar un parte sin inventario?
 
-**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/home-inventory-for-insurance)**
+**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/home-inventory-for-insurance?utm_source=github&utm_medium=articles)**

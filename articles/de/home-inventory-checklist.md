@@ -27,4 +27,4 @@ canonical: https://stash-findr.app/de/blog/home-inventory-checklist
 - Ist eine Tabelle oder eine App besser für die Inventarliste?
 - Wo bewahre ich die Inventarliste auf?
 
-**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/home-inventory-checklist)**
+**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/home-inventory-checklist?utm_source=github&utm_medium=articles)**

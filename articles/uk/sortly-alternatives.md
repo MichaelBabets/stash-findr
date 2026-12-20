@@ -30,4 +30,4 @@ _Stash Findr робимо ми, і він є серед застосунків �
 - Яка найкраща безкоштовна альтернатива Sortly для дому?
 - Чи є альтернатива Sortly без підписки?
 
-**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/sortly-alternatives)**
+**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/sortly-alternatives?utm_source=github&utm_medium=articles)**

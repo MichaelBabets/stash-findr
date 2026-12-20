@@ -28,4 +28,4 @@ canonical: https://stash-findr.app/pl/blog/expiration-date-tracker-app
 - Czy można śledzić terminy gwarancji i dokumentów?
 - Czy arkusz w Excelu wystarczy do terminów ważności?
 
-**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/expiration-date-tracker-app)**
+**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/expiration-date-tracker-app?utm_source=github&utm_medium=articles)**

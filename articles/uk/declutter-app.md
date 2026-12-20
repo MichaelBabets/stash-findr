@@ -30,4 +30,4 @@ canonical: https://stash-findr.app/uk/blog/declutter-app
 - Як не дати хламу повернутися?
 - Чи варто вести облік речей після розхламлення?
 
-**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/declutter-app)**
+**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/declutter-app?utm_source=github&utm_medium=articles)**

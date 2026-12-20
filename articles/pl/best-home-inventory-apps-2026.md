@@ -31,4 +31,4 @@ _Tworzymy Stash Findr, jedną z aplikacji w tym artykule. Informacje o innych ap
 - Czy jest aplikacja do inwentaryzacji domu bez subskrypcji?
 - Jaka aplikacja jest najlepsza do spisu mienia do ubezpieczenia?
 
-**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/best-home-inventory-apps-2026)**
+**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/best-home-inventory-apps-2026?utm_source=github&utm_medium=articles)**

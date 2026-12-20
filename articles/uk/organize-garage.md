@@ -38,4 +38,4 @@ canonical: https://stash-findr.app/uk/blog/organize-garage
 - Чи треба робити картку на кожен шуруп?
 - Як організувати інструменти в гаражі?
 
-**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/organize-garage)**
+**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/organize-garage?utm_source=github&utm_medium=articles)**

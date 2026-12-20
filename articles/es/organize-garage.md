@@ -38,4 +38,4 @@ canonical: https://stash-findr.app/es/blog/organize-garage
 - ¿Hace falta una ficha para cada tornillo?
 - ¿Cómo organizo las herramientas del garaje?
 
-**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/organize-garage)**
+**[Leer el artículo completo en stash-findr.app →](https://stash-findr.app/es/blog/organize-garage?utm_source=github&utm_medium=articles)**

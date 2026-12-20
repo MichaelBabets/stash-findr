@@ -30,4 +30,4 @@ canonical: https://stash-findr.app/pl/blog/moving-box-tracker-app
 - Co włożyć do kartonu „otwórz najpierw”?
 - Czy używać kodów QR na kartonach?
 
-**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/moving-box-tracker-app)**
+**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/moving-box-tracker-app?utm_source=github&utm_medium=articles)**

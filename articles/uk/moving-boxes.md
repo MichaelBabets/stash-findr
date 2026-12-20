@@ -34,4 +34,4 @@ canonical: https://stash-findr.app/uk/blog/moving-boxes
 - Де взяти коробки для переїзду безкоштовно?
 - Як відстежувати, що в кожній коробці?
 
-**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/moving-boxes)**
+**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/moving-boxes?utm_source=github&utm_medium=articles)**

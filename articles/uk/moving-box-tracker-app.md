@@ -30,4 +30,4 @@ canonical: https://stash-findr.app/uk/blog/moving-box-tracker-app
 - Що покласти в коробку «відкрити першою»?
 - Чи можна використовувати QR-коди на коробках?
 
-**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/moving-box-tracker-app)**
+**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/moving-box-tracker-app?utm_source=github&utm_medium=articles)**

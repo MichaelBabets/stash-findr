@@ -29,4 +29,4 @@ canonical: https://stash-findr.app/it/blog/pantry-freezer-inventory-app
 - Ogni quanto aggiorno l'inventario della dispensa?
 - Posso condividere l'inventario della dispensa con la famiglia?
 
-**[Leggi l'articolo completo su stash-findr.app →](https://stash-findr.app/it/blog/pantry-freezer-inventory-app)**
+**[Leggi l'articolo completo su stash-findr.app →](https://stash-findr.app/it/blog/pantry-freezer-inventory-app?utm_source=github&utm_medium=articles)**

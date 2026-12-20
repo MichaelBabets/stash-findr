@@ -1,7 +1,7 @@
 # Privacy and data
 
-A plain-language summary. The binding text is the [privacy policy](https://stash-findr.app/privacy) and the
-[terms of use](https://stash-findr.app/terms).
+A plain-language summary. The binding text is the [privacy policy](https://stash-findr.app/privacy?utm_source=github&utm_medium=docs) and the
+[terms of use](https://stash-findr.app/terms?utm_source=github&utm_medium=docs).
 
 ## The short version
 
@@ -13,7 +13,7 @@ A plain-language summary. The binding text is the [privacy policy](https://stash
   app's profile settings.
 - **Your data isn't sold.**
 - **You can take everything with you** as a ZIP at any time, and delete your account from the app or at
-  <https://stash-findr.app/delete-account>.
+  [stash-findr.app/delete-account](https://stash-findr.app/delete-account?utm_source=github&utm_medium=docs).
 
 ## Where each kind of data lives
 

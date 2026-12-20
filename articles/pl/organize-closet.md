@@ -36,4 +36,4 @@ canonical: https://stash-findr.app/pl/blog/organize-closet
 - Jak zorganizować ubrania dzieci?
 - Układać szafę według koloru czy według rodzaju?
 
-**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/organize-closet)**
+**[Przeczytaj cały artykuł na stash-findr.app →](https://stash-findr.app/pl/blog/organize-closet?utm_source=github&utm_medium=articles)**

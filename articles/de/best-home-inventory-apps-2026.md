@@ -31,4 +31,4 @@ _Wir entwickeln Stash Findr, eine der Apps in diesem Artikel. Die Angaben zu den
 - Gibt es eine Inventar-App ohne Abo?
 - Welche App ist am besten für die Hausratversicherung?
 
-**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/best-home-inventory-apps-2026)**
+**[Den ganzen Artikel auf stash-findr.app lesen →](https://stash-findr.app/de/blog/best-home-inventory-apps-2026?utm_source=github&utm_medium=articles)**

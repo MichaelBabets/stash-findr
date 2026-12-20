@@ -29,4 +29,4 @@ canonical: https://stash-findr.app/uk/blog/pantry-freezer-inventory-app
 - Як часто оновлювати облік продуктів?
 - Чи можна вести облік продуктів разом із родиною?
 
-**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/pantry-freezer-inventory-app)**
+**[Читати повну статтю на stash-findr.app →](https://stash-findr.app/uk/blog/pantry-freezer-inventory-app?utm_source=github&utm_medium=articles)**

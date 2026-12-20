@@ -34,4 +34,4 @@ canonical: https://stash-findr.app/blog/home-inventory-for-insurance
 - Is a video walkthrough enough?
 - Can I make an insurance claim without a home inventory?
 
-**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/home-inventory-for-insurance)**
+**[Read the full article on stash-findr.app →](https://stash-findr.app/blog/home-inventory-for-insurance?utm_source=github&utm_medium=articles)**
