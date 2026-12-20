@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6817072925"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/uk-ua" alt="Завантажити в App Store" height="48" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.stashfindr.app"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/ua_badge_web_generic.png" alt="Доступно в Google Play" height="71" /></a>
+  <a href="https://apps.apple.com/app/id6817072925"><img src="assets/badges/app-store-uk.svg" alt="Завантажити в App Store" height="48" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.stashfindr.app"><img src="assets/badges/google-play-uk.png" alt="Завантажити з Google Play" height="48" /></a>
 </p>
 
 <p align="center">
