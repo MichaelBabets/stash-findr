@@ -95,7 +95,7 @@ More: [How it works, with diagrams](docs/how-it-works.md).
 - **Shared family catalogs**, sync between devices (Pro)
 - **PIN and Face ID / Touch ID lock**, **ZIP export and import**, **home screen widgets**
 
-Full list: [docs/features.md](docs/features.md).
+Every feature on its own page: [docs/features](docs/features/README.md).
 
 ## Pricing
 
@@ -121,7 +121,7 @@ English · Українська · Polski · Deutsch · Français · Español ·
 
 | Folder | What's inside |
 |---|---|
-| [`docs/`](docs) | Features, how it works, use cases, pricing, FAQ, privacy and data, architecture, press kit |
+| [`docs/`](docs) | Features (one page each), how it works, use cases, pricing, FAQ, privacy and data, press kit |
 | [`articles/`](articles) | Summaries of the [Stash Findr blog](https://stash-findr.app/blog) guides, in 7 languages, with links to the full articles |
 | [`store-listing/`](store-listing) | The App Store and Google Play texts, in 7 languages |
 | [`checklists/`](checklists) | The free home inventory checklist: printable PDF and CSV for Excel / Google Sheets, in 7 languages |

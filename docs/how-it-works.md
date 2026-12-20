@@ -151,4 +151,4 @@ pie showData
 - Packs: **15 tokens $0.99 · 50 tokens $2.99 · 175 tokens $9.99** (US App Store); with Pro every pack has 30% more.
 - Tokens **never expire**. Cards made by hand never cost anything.
 
-See also: [features](features.md) · [pricing](pricing.md) · [architecture](architecture.md).
+See also: [features](features/README.md) · [pricing](pricing.md) · [FAQ](faq.md).
